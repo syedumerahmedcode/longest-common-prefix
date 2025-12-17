@@ -1,3 +1,5 @@
+import java.util.Arrays;
+
 public class App {
     public static void main(String[] args) throws Exception {
         /**
@@ -21,5 +23,15 @@ public class App {
          * 
          */
         System.out.println("Hello, World!");
+        String[] firstInput = { "flower", "flow", "flight" };
+        Solution solution = new Solution();
+        String result = solution.longestCommonPrefix(firstInput);
+        System.out.println(
+                "The given input is:" + Arrays.toString(firstInput) + " and the longest common prefix is: " + result);
+
+        String[] secondInput = { "dog", "racecar", "car" };
+        result = solution.longestCommonPrefix(secondInput);
+        System.out.println(
+                "The given input is:" + Arrays.toString(secondInput) + " and the longest common prefix is: " + result);
     }
 }
